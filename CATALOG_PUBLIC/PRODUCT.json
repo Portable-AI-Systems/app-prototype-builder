@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "publish": true,
+  "slug": "app-prototype-builder",
+  "name": "App Prototype Builder",
+  "subtitle": "Turn Ideas Into Working Web App Prototypes",
+  "description": "Turn a product idea into a structured prototype workflow.",
+  "status": "in-preparation",
+  "presentation": {
+    "audience": "Product creators and teams exploring web application ideas.",
+    "features": [
+      "Clarify the product brief.",
+      "Define core features and interactions.",
+      "Structure a prototype workflow."
+    ],
+    "workflow": [
+      "Describe the application.",
+      "Define essential user flows.",
+      "Prepare the prototype specification."
+    ],
+    "outputs": [
+      "Product brief",
+      "Prototype specification",
+      "Planned web prototype"
+    ]
+  },
+  "download": {
+    "access": "unavailable"
+  }
+}
