@@ -4,29 +4,58 @@
   "slug": "app-prototype-builder",
   "name": "App Prototype Builder",
   "subtitle": "Turn Ideas Into Working Web App Prototypes",
-  "description": "Turn a product idea into a structured prototype workflow.",
+  "description": "Turn an app idea or an existing project configuration into an approved blueprint and a V1 web prototype, with a run guide and an acceptance checklist when the host supports delivery.",
   "status": "in-preparation",
   "presentation": {
-    "audience": "Product creators and teams exploring web application ideas.",
+    "audience": "Solo makers, product teams, educators and designers building client-side web prototypes.",
     "features": [
-      "Clarify the product brief.",
-      "Define core features and interactions.",
-      "Structure a prototype workflow."
+      "Start fast or complete the guided specification.",
+      "Import a PROJECT_CONFIG.json or export a reusable project specification.",
+      "Catch target and architecture conflicts before approving the blueprint.",
+      "Generate a V1 prototype, run instructions and an acceptance checklist when supported."
     ],
     "workflow": [
-      "Describe the application.",
-      "Define essential user flows.",
-      "Prepare the prototype specification."
+      "Start with an app brief or import PROJECT_CONFIG.json.",
+      "Review the required features, constraints and proposed runtime.",
+      "Approve the blueprint, then ask for the prototype and acceptance checks."
     ],
     "outputs": [
       "Product brief",
       "Prototype specification",
       "Planned web prototype"
+    ],
+    "version_label": "In preparation · Private candidate 1.0.1",
+    "quick_start": "**Private evaluation only.** If you already have the authorized candidate ZIP, attach it to an AI chat that can read archives. On a compatible host, sending the ZIP starts the workflow. If it does not, ask the assistant to read START.md and the required local resources, or extract the archive manually.\n\n1. Start with an app brief or import PROJECT_CONFIG.json.\n2. Review the required features, constraints and proposed runtime.\n3. Approve the blueprint, then ask for the prototype and acceptance checks.\n\n```text\n/fast — Design an offline, single-page checklist for site inspections. Use only vanilla HTML, CSS and JavaScript. Show me the blueprint before generating any code.\n```\n\nThis is an illustrative request, not evidence of an independently observed run.",
+    "sections": [
+      {
+        "title": "Who it is for",
+        "text": "Solo makers, product teams, educators and designers building client-side web prototypes."
+      },
+      {
+        "title": "What it does",
+        "text": "- Start fast or complete the guided specification.\n- Import a PROJECT_CONFIG.json or export a reusable project specification.\n- Catch target and architecture conflicts before approving the blueprint.\n- Generate a V1 prototype, run instructions and an acceptance checklist when supported."
+      },
+      {
+        "title": "From brief to result",
+        "text": "1. Start with an app brief or import PROJECT_CONFIG.json.\n2. Review the required features, constraints and proposed runtime.\n3. Approve the blueprint, then ask for the prototype and acceptance checks."
+      },
+      {
+        "title": "Expected outputs",
+        "text": "- Product brief\n- Prototype specification\n- Planned web prototype"
+      },
+      {
+        "title": "Compatibility and limits",
+        "text": "Browser verification, actual file creation and ZIP export require host tools. A delivered source block is not evidence that the app was run."
+      },
+      {
+        "title": "Release and access",
+        "text": "**Candidate 1.0.1.** Independent runtime validation remains pending. The public listing is still in preparation. No public ZIP, standalone skill, or Master Prompt download is approved here. This guide and the example above describe intended behavior."
+      }
     ]
   },
   "download": {
     "access": "unavailable"
   },
   "cover_path": "CATALOG_PUBLIC/COVER.png",
-  "cover_sha256": "f9b2df09366267aca19399d056e56bcc504c96b5a93e3923054a2d698b512feb"
+  "cover_sha256": "81fb2375eea935a38ca454bfd26f8f492fa8c5d49ae4e707b27be57d384cc7c6"
 }
